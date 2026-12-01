@@ -3,7 +3,7 @@
 # see .github/dependabot.yml). Loose lower bounds — the Pages build
 # pulls the latest patch each run, mkdocs-strict catches breakage.
 
-mkdocs>=1.6
+mkdocs>=1.6.1
 mkdocs-material>=9.8.0
 mkdocs-git-revision-date-localized-plugin>=1.7.0
 mike>=2.2.0
